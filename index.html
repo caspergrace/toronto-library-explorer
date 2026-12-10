@@ -41,8 +41,8 @@
         <button id="cyclingRoute" disabled>Cycling Route</button>
     </div>
 
-<!-- Display route distance and estimated travel time -->
-<p id="routeResult"></p>
+    <!-- Display route distance and estimated travel time -->
+    <p id="routeResult"></p>
     
     <!-- Display nearby Bike Share station results -->
     <div id="bikeShareResult"></div>
@@ -51,6 +51,14 @@
 
     <!-- Define the container where the map will be displayed -->
     <div id="map"></div>
+
+    <!-- Acknowledge data sources and mapping services -->
+    <footer>
+        Data: Toronto Public Library and Bike Share Toronto |
+        Basemap: OpenStreetMap |
+        Routing: Valhalla |
+        Built with Leaflet and Turf.js
+    </footer>
 
     <!-- Load the Leaflet JavaScript library -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>

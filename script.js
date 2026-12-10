@@ -666,8 +666,12 @@ async function calculateRoute(mode) {
 
     try {
 
-        // Request a route from the external routing service
-        const response = await fetch(url);
+       // Identify the application when requesting routing data
+        const response = await fetch(url, {
+            headers: {
+                'X-Client-Id': 'caspergrace.github.io/toronto-library-explorer'
+    }
+});
 
         if (!response.ok) {
             throw new Error('Could not calculate route');
