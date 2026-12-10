@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Toronto Public Library Explorer</title>
+
+    <!-- Load Leaflet's CSS for map appearance -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- Load my CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Heading for the mapping application -->
+    <h1>Toronto Public Library Explorer</h1>
+
+<!-- Create a buttons for automatic and manual location selection -->
+<div id="controls">
+
+    <!-- Use the browser's geolocation service -->
+    <button id="findNearest">
+        Find My Nearest Library
+    </button>
+
+    <!-- Allow users to select their location manually -->
+    <button id="manualLocation">
+        Select Location on Map
+    </button>
+
+    <!-- Display instructions and nearest-library results -->
+    <p id="nearestResult"></p>
+
+    <!-- Route selection controls -->
+    <div id="routeControls">
+        <button id="walkingRoute" disabled>Walking Route</button>
+        <button id="cyclingRoute" disabled>Cycling Route</button>
+    </div>
+
+<!-- Display route distance and estimated travel time -->
+<p id="routeResult"></p>
+    
+    <!-- Display nearby Bike Share station results -->
+    <div id="bikeShareResult"></div>
+
+</div>
+
+    <!-- Define the container where the map will be displayed -->
+    <div id="map"></div>
+
+    <!-- Load the Leaflet JavaScript library -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Load Turf.js for spatial analysis -->
+    <script src="https://cdn.jsdelivr.net/npm/@turf/turf@7.2.0/turf.min.js"></script>
+
+    <!-- Load my JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+/* Arrange the application vertically within the browser window */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Style the heading font, colour, alignment */
+h1 {
+    text-align: center;
+    font-size: 22px;
+    padding: 15px;
+    margin: 0;
+    background-color: #245c46;
+    color: white;
+}
+
+/* Allow the map to fill the remaining available space */
+#map {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+}
+
+/* Prevent the header and controls from shrinking */
+h1,
+#controls {
+    flex-shrink: 0;
+}
+
+/* Style the Find My Nearest Library button */
+#findNearest {
+    padding: 10px 18px;
+    background-color: #245c46;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Change button colour when the mouse hovers */
+#findNearest:hover {
+    background-color: #367d60;
+}
+
+/* Style the text showing the nearest library */
+#nearestResult {
+    font-size: 14px;
+    margin: 8px 0 0;
+}
+
+/* Style the manual location button */
+#manualLocation {
+    padding: 10px 18px;
+    background-color: #367db9;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Highlight the manual button when hovering */
+#manualLocation:hover {
+    background-color: #245d8c;
+}
+
+/* Change cursor when selecting a location */
+#map.selecting-location {
+    cursor: crosshair;
+}
+
+/* Give the basemap a paper-like appearance */
+.library-basemap {
+    filter: saturate(0.5) sepia(0.25) contrast(0.9) brightness(1.05);
+}
+
+/* Map legend */
+.map-legend {
+    background: white;
+    padding: 12px;
+    border-radius: 5px;
+    box-shadow: 0 1px 5px #0003;
+    font-size: 12px;
+}
+
+.map-legend strong {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.map-legend div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 5px 0;
+}
+
+.map-legend img {
+    width: 20px;
+    height: 20px;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin: 0 5px;
+}
+
+.bike-station {
+    background: #e88b2b;
+}
+
+.nearby-station {
+    background: #cf2e12;
+}
+
+.user-location {
+    background: #3478ce;
+}
+
+.legend-line {
+    display: inline-block;
+    width: 20px;
+    border-top: 3px solid;
+}
+
+.walking-route {
+    border-color: #8055a5;
+    border-top-style: dashed;
+}
+
+.cycling-route {
+    border-color: #245c46;
+}
+
+/* Walking and cycling route buttons */
+#routeControls button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+#walkingRoute {
+    background-color: #8055a5;
+}
+
+#cyclingRoute {
+    background-color: #245c46;
+}
+
+#routeControls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#routeResult {
+    font-size: 14px;
+    margin: 5px 0;
+}
